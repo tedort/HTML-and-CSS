@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.loginForm {
+    background: #fff;
+    box-shadow: 0 0 1em 0 rgb(0, 0, 0, 0.2);
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+fieldset {
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+legend {
+    font-weight: 800;
+    border-bottom: 1px solid silver;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+.field label {
+    order: -1;
+}
+
+.loginForm input:required ~ label::after {
+    content: '*';
+    color: #ff0000;
+    padding-left: 5px;
+}
+
+.loginForm input {
+    border: 2px solid silver;
+    padding: 5px;
+}
+
+.loginForm input[type="submit"] {
+    border: 0;
+    background: darkorange;
+    color: #fff;
+    font-size: 1.3rem;
+}

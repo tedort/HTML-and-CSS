@@ -1,0 +1,35 @@
+html {
+    font-family: "Lato", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    font-family: inherit;
+}
+
+article {
+    padding-bottom: 10px;
+}
+
+.main-section {
+    border: 2px solid lightgray;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.bigger {
+    font-size: 18px;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+h3 {
+    font-size: 25px;
+}

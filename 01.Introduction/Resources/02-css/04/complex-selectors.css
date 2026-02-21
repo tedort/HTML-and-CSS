@@ -1,0 +1,27 @@
+a {
+    text-decoration: none;
+}
+
+li {
+    font-weight: bold;
+}
+
+li + li {
+    font-weight: normal;
+}
+
+li + li + li {
+    font-style: oblique;
+}
+
+.specific > section {
+    background-color: rgb(99, 181, 181);
+}
+
+header {
+    color: red;
+}
+
+img {
+    border: 12px solid red;
+}

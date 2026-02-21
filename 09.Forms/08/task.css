@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    background: silver;
+}
+
+form {
+    max-width: 450px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form fieldset {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+form fieldset p {
+    flex: 0 0 100%;
+    margin-top: 10px;
+}
+
+form fieldset > div {
+    width: 100%;
+}
+
+form fieldset > div p {
+    margin-bottom: 5px;
+    font-style: italic;
+    font-weight: 300;
+}
+
+fieldset.column {
+    flex-direction: column;
+}
+
+input:required:invalid {
+    border: 1px solid red;
+}
+
+input:required:valid {
+    border: 1px solid green;
+    border-radius: 3px;
+}
+
+input:focus {
+    outline: none;
+}
+
+input[type=text],
+input[type=password],
+input[type=tel],
+input[type=email],
+input[type=number] {
+    padding: 5px;
+}
+
+.required::after {
+    content: '*';
+    color: #ff0000;
+}
+
+input[type=submit] {
+    background: red;
+    border: 0;
+    padding: 10px;
+    color: #fff;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background: black;
+}
+
+legend {
+    background: black;
+    color: #fff;
+    padding: 10px;
+}
+
+label {
+    font-size: 10px;
+}
+
+select {
+    width: 100%;
+}

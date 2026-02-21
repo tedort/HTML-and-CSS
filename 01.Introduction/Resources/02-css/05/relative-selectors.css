@@ -1,0 +1,36 @@
+section p {
+    font-family: Arial, Helvetica, sans-serif
+}
+
+ul > li {
+    font-weight: bold;
+}
+
+li {
+    padding: 5px;
+    list-style: none;
+}
+
+.highlighted ~ article {
+    background-color: red;
+}
+
+h2 ~ p {
+    color: blue;
+}
+
+.special {
+    color: blue;
+}
+
+#red-item {
+    color: red;
+}
+
+#after-special {
+    color: green;
+}
+
+a {
+    text-decoration: none;
+}

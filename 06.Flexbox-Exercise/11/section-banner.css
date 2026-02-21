@@ -1,0 +1,56 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    background: #eee;
+}
+
+.container {
+    margin: 10px auto;
+    padding: 20px;
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    background: white;
+}
+
+.left-side {
+    flex: 0 0 70%;
+}
+
+.right-side {
+    flex: 0 0 30%;
+    background: #eee;
+    height: 100;
+    margin: 10px 0;
+    border: 1px solid #eee;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+a {
+    text-decoration: none;
+    margin: 0 10px 0 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.buttons {
+    margin: 20px 0px;
+}
+
+#chat {
+    color: white;
+    background-color: purple;
+}
+
+#more {
+    color: black;
+    background-color: #eee;
+}

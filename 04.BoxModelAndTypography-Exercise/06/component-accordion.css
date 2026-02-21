@@ -1,0 +1,30 @@
+html {
+    font-family: "Lato", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    font-family: inherit;
+}
+
+.main-section {
+    width: 70%;
+    margin: 30px auto;
+}
+
+.main-section details {
+    border: 1px solid #c0c0c0;
+    padding: 20px;
+    border-bottom: 0;
+}
+
+
+.main-section details:last-child {
+    border-bottom: 1px solid #c0c0c0;
+}
+
+.main-section details summary {
+    font-weight: 700;
+    cursor: pointer;
+}

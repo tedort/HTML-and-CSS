@@ -1,0 +1,28 @@
+.highlighted {
+    color: aqua;
+}
+
+.highlighted ~ .multiple {
+    color: blue;
+}
+
+#SoftUni {
+    color: orange;
+}
+
+#special {
+    background-color: orange;
+}
+
+.important {
+    font-size: 18px;
+}
+
+#first {
+    color: aquamarine;
+}
+
+#third {
+    color: red;
+    font-style: italic;
+}

@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    background: #fff;
+    font-family: "Poppins";
+}
+
+.container {
+    display: flex;
+    margin: 20px auto;
+    width: 95%;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 30px 90px;
+}
+
+img {
+    width: 600px;
+    height: 500px;
+}
+
+.image {
+    padding: 20px 50px 20px 70px;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.about-us, .mission-and-vision {
+    background: #f3f3f3;
+}
+
+.about-us {
+    padding: 60px 50px;
+    margin-top: 20px;
+    margin-right: 100px;
+    border-left: 5px solid #7ab730;
+}
+
+.about-us h2 {
+    color: #7ab730;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.about-us p {
+    font-size: 3rem;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.main-content > p {
+    color: #656565;
+    font-weight: 600;
+    margin: 20px 35px;
+}
+
+.mission-and-vision {
+    margin-right: 100px;
+    padding-bottom: 50px;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.links a {
+    padding: 2px 182px;
+    text-transform: uppercase;
+}
+
+#mission {
+    background-color: #7ab730;
+    color: #fff;
+}
+
+#vision {
+    background-color: #f0f0f0;
+    color: #7ab730;
+}
+
+.mission-and-vision p {
+    font-size: 0.9rem;
+    font-weight: 300;
+    opacity: 0.6;
+    padding: 0 20px;
+}

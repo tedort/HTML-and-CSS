@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    font-family: "Poppins";
+}
+
+
+header {
+    background-color: #f195b2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.help-links, .social-network-header {
+    margin-top: 10px;
+    color: #fff;
+}
+
+.help-links a:nth-child(1)::after,
+.help-links a:nth-child(2)::after {
+    content: '|';
+    padding-left: 15px;
+}
+
+.help-links a {
+    padding: 10px;
+}
+
+.main-menu {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    position: relative;
+    top: 30px;
+    padding: 0 120px;
+    border-radius: 50px;
+}
+
+.main-menu a {
+    padding: 10px 20px;
+    font-weight: 800;
+}
+
+.main-menu h1,
+footer h1 {
+    display: inline-block;
+    color: #f195b2;
+    text-transform: uppercase;
+    margin: 0 30px;
+    font-size: 2.5rem;
+}
+
+.special-letter {
+    text-transform: lowercase;
+    color: #62c3e7;
+}
+
+.traditional-background {
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient( rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5) ), url(images/carousel-1.jpg); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 10px solid #aaacb2;;
+}
+
+.traditional-background h2, 
+.traditional-background h3, 
+.traditional-background a {
+    color: #fff;
+}
+
+.traditional-background h2 {
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+
+.traditional-background h3 {
+    font-size: 5rem;
+}
+
+.traditional-background a {
+    background-color: #f195b2;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+.traditional-info {
+    background: #c8e7f8;
+    padding-top: 100px;
+    position: relative;
+}
+
+.traditional-info h2::before {
+    position: absolute;
+    left: 50%;
+    content: "";
+    border-top: .3rem solid #f195b2;
+    width: 6rem;
+}
+
+.traditional-info h2 {
+    color: #555555;
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.traditional-info .wrapper {
+    display: flex;
+    padding: 20px 250px;
+    gap: 50px;
+}
+
+.traditional-info img {
+    height: 400px;
+}
+
+.about-us, .our-features {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    gap: 20px;
+}
+
+.about-us a,
+.our-features a {
+    text-align: center;
+    color: #fff;
+    padding: 10px 15px;
+    width: 150px;
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+.about-us a {
+    background-color: #62c3e7;
+
+}
+
+.our-features a {
+    background-color: #f195b2;
+}
+
+.wrapper h3 {
+    color: #555555;
+    font-size: 1.6rem;
+}
+
+.special,
+.tick p {
+    color: #6c757d;
+    font-weight: 800;
+    font-size: 1.3rem;
+}
+
+.tick p::before {
+    content: '✓';
+    color: #62c3e7;
+    font-weight: 800;
+    padding-right: 10px;
+}
+
+.tick p {
+    padding: 5px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
+
+footer h1 {
+    font-size: 3rem;
+}
+
+.social-network-footer {
+    color: #62c3e7;
+    padding: 20px;
+}
+
+.social-network-header a {
+    color: #fff;
+    padding: 10px;
+}
+
+.social-network-footer a {
+    border: 2px solid #62c3e7;
+    padding: 10px 15px;
+    border-radius: 50%;
+}
+
+.contacts {
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+}
+
+.get-in-touch {
+    border-right: 2px solid #000;
+    padding-right: 30px;
+    text-align: right;
+}
+
+.get-in-touch p:first-child,
+.hours p:first-child {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.purple {
+    color: #f195b2;
+}

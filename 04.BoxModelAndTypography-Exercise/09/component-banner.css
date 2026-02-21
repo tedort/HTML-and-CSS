@@ -1,0 +1,30 @@
+body {
+    font-family: "Lato", sans-serif;
+}
+
+.banner {
+    background-image: url('images/image1.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner h1, .banner h2 {
+    color: white;
+    text-align: center;
+}
+
+.banner h1 {
+    margin-bottom: 0;
+    font-size: 1.8rem;
+    font-weight: 900;
+}
+
+.banner h2 {
+    font-weight: 500;
+}

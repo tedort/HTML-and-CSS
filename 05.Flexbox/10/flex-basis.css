@@ -1,0 +1,30 @@
+.flex-container {
+    display: flex;
+    width: 400px;
+    padding: 1em;
+    border: 2px solid blue;
+}
+
+.flex-container .flex-item {
+    border: 2px solid black;
+    padding: 20px;
+    background: #eee;
+}
+
+.flex-basis-5em .flex-item {
+    flex-basis: 5em;
+}
+
+.flex-shrink-zero .flex-item {
+    flex-shrink: 0;
+    max-width: 5em;
+}
+
+.flex-grow-one {
+    width: 900px;
+}
+
+.flex-grow-one .flex-item {
+    flex-grow: 1;
+    min-width: 5em;
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="task.css">
+    <title>Flex Task</title>
+</head>
+<body>
+    <form>
+
+        <fieldset class="column">
+            <legend>Personal Details</legend>
+            <label for="first_name" class="required">First Name</label>
+            <input type="text" id="first_name" name="first_name" required placeholder="Enter your first name">
+
+            <label for="last_name" class="required">Last Name</label>
+            <input type="text" id="last_name" name="last_name"  required placeholder="Enter your last name">
+
+            <label for="password" class="required">Password</label>
+            <input type="password" id="password"    name="password" required minlength="6">
+
+            <label for="email" class="required">Email</label>
+            <input type="email" id="email" name="email"    required>
+
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone"   placeholder="882-02-02-02" pattern="[0-9]{3}-[0-9] {2}-[0-9]{2}-[0-9]{2}">
+
+            <label for="height">Enter your height</label>
+            <input type="number" id="height" name="height"  min="110" max="250" value="150" step="0.5">
+
+            <label for="weight">Enter your weight</label>
+            <input type="range" id="weight" name="weight"  min="40" max="150" value="70" step="5">
+
+            <label for="month">Enter month</label>
+            <input type="month" id="month" name="month">
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferences</legend>
+
+                <div>
+                    <p>Which course would you like to join?</p>
+                    <input type="radio" name="course_choice" id="react" value="React.js">
+                    <label for="react">React.js</label>
+                    <input type="radio" name="course_choice" id="next" value="Next.js">
+                    <label for="react">Next.js</label>
+                </div>
+
+                <div>
+                    <p>Which is your choice for back-end coding?</p>
+                    <input type="checkbox" name="backend_choice" id="php" value="PHP">
+                    <label for="php">PHP</label>
+                    <input type="checkbox" name="backend_choice" id="python" value="Python">
+                    <label for="python">Python</label>
+                </div>
+
+                <div>
+                    <p>What is your favourite IDE?</p>
+                    <select name="ide" id="ide-choice">
+                        <option value="">Please choose an option</option>
+                        <option value="VSCode">VS Code</option>
+                        <option value="Atom">Atom</option>
+                        <option value="NetBeans">NetBeans</option>
+                    </select>
+                </div>
+
+                <div>
+                    <p>What is your favourite IDE?</p>
+                    <select name="ide-multiple" id="ide-choice" multiple>
+                        <option value="">Please choose an option</option>
+                        <option value="VSCode">VS Code</option>
+                        <option value="Atom">Atom</option>
+                        <option value="NetBeans">NetBeans</option>
+                    </select>
+                </div>
+                
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional information</legend>
+                <div>
+                    <label for="file">Upload your CV</label>
+                    <input type="file" id="file" name="file" accept="image/*">
+                </div>
+
+                <div>
+                    <label for="file">Upload your Motivational Letter</label>
+                    <input type="file" id="file" name="file" accept="image/*" multiple size="1000000">
+                </div>
+
+                <div>
+                    <label for="letter">Write your Motivational letter</label>
+                    <textarea name="letter" id="letter" rows="4" cols="50" placeholder="Please, write something."></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Some more examples</legend>
+                <div>
+                    <label for="search">Search:</label>
+                    <input type="search" id="search" name="search">
+                </div>
+
+                <div>
+                    <label for="website">Website</label>
+                    <input type="url" id="website"  name="website">
+                </div>
+
+            </fieldset>
+
+            <input type="submit" value="Register">
+    </form>
+</body>
+</html>
